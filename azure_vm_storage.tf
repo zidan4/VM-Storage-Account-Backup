@@ -1,6 +1,6 @@
 provider "azurerm" {
   features {}
-}
+} 
 
 # 1️⃣ Resource Group
 resource "azurerm_resource_group" "rg" {
